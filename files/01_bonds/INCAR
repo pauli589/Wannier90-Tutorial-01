@@ -1,0 +1,25 @@
+SYSTEM = Si A
+ENCUT = 400
+PREC = Accurate
+EDIFF = 1E-8
+ISMEAR = 0
+SIGMA = 0.1
+ISYM = -1
+ISTART = 0
+ICHARG = 11
+NSW = 0
+LREAL = .FALSE.
+LWAVE = .FALSE.
+LCHARG = .FALSE.
+NBANDS = 4
+NUM_WANN = 4
+LWANNIER90 = .TRUE.
+LWRITE_UNK = .TRUE.
+WANNIER90_WIN = "
+begin projections
+f= 0.125, 0.125, 0.125:s
+f=-0.375, 0.125, 0.125:s
+f= 0.125,-0.375, 0.125:s
+f= 0.125, 0.125,-0.375:s
+end projections
+"
